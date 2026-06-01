@@ -1,0 +1,45 @@
+.login-bg {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  padding: 2rem; background: #042C53; position: relative; overflow: hidden;
+}
+.login-bg::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse 60% 60% at 20% 50%, rgba(24,95,165,.25) 0%, transparent 60%),
+              radial-gradient(ellipse 40% 40% at 80% 20%, rgba(55,138,221,.15) 0%, transparent 50%);
+}
+.login-deco { position: absolute; border-radius: 50%; border: 1px solid rgba(255,255,255,.06); }
+.login-deco.d1 { width: 500px; height: 500px; top: -150px; right: -100px; }
+.login-deco.d2 { width: 300px; height: 300px; bottom: -80px; left: -80px; }
+.login-card {
+  background: rgba(255,255,255,.97); border-radius: 20px; padding: 2.5rem;
+  width: 100%; max-width: 390px; position: relative; z-index: 1;
+  animation: scaleIn .5s var(--ease);
+  box-shadow: 0 32px 64px rgba(4,44,83,.35), 0 8px 16px rgba(4,44,83,.2);
+}
+.l-logo { display: flex; align-items: center; gap: 12px; margin-bottom: 2.5rem; }
+.l-logo-icon { width: 42px; height: 42px; background: var(--navy); border-radius: 12px; display: flex; align-items: center; justify-content: center; }
+.l-logo-name { font-size: 20px; font-weight: 500; color: var(--navy); letter-spacing: -.3px; }
+.l-logo-badge { font-size: 10px; color: var(--blue); background: var(--blue5); padding: 2px 7px; border-radius: 20px; font-weight: 500; }
+.l-h { font-size: 22px; font-weight: 500; color: var(--navy); margin-bottom: .3rem; }
+.l-sub { font-size: 13px; color: #5F5E5A; margin-bottom: 2rem; }
+.lf { margin-bottom: 1.1rem; }
+.lf label { display: block; font-size: 11px; font-weight: 500; color: #888780; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 6px; }
+.lf select, .lf input {
+  width: 100%; padding: 11px 14px; border: 1.5px solid #D3D1C7; border-radius: 10px;
+  font-size: 14px; color: var(--navy); background: white; outline: none;
+  transition: border-color .2s var(--ease), box-shadow .2s var(--ease); appearance: none;
+}
+.lf select:focus, .lf input:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(24,95,165,.12); }
+.sw { position: relative; }
+.sw::after { content: ''; position: absolute; right: 14px; top: 50%; transform: translateY(-50%); width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 5px solid #888780; pointer-events: none; }
+.l-btn {
+  width: 100%; padding: 12px; border: none; border-radius: 10px; background: var(--navy);
+  color: white; font-size: 14px; font-weight: 500; margin-top: .5rem;
+  transition: background .2s var(--ease), transform .15s var(--ease), box-shadow .2s var(--ease);
+  position: relative; overflow: hidden;
+}
+.l-btn::after { content: ''; position: absolute; inset: 0; background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,.15) 50%, transparent 70%); transform: translateX(-100%); transition: transform .5s var(--ease); }
+.l-btn:hover { background: var(--navy2); box-shadow: 0 8px 20px rgba(4,44,83,.3); transform: translateY(-1px); }
+.l-btn:hover::after { transform: translateX(100%); }
+.l-btn:active { transform: translateY(0) scale(.99); }
+.l-hint { font-size: 11px; color: #B4B2A9; text-align: center; margin-top: 1.2rem; }

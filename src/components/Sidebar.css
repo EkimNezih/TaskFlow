@@ -1,0 +1,7 @@
+.sidebar { width: 200px; background: white; border-right: 1px solid #E8ECF0; padding: 1rem 0; flex-shrink: 0; overflow-y: auto; }
+.nav-sec { font-size: 10px; color: #bbb; padding: .75rem 1rem .3rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 500; }
+.nav-i { display: flex; align-items: center; gap: 9px; padding: 9px 1rem; font-size: 13px; color: #666; cursor: pointer; transition: all .2s; margin: 1px 7px; border-radius: 7px; position: relative; }
+.nav-i:hover { background: #f0f4f8; color: var(--navy); }
+.nav-i.active { background: var(--blue5); color: var(--blue); font-weight: 500; }
+.nav-i.active::before { content: ''; position: absolute; left: -7px; top: 50%; transform: translateY(-50%); width: 3px; height: 18px; background: var(--blue); border-radius: 0 3px 3px 0; }
+.ni { width: 16px; height: 16px; flex-shrink: 0; }

@@ -1,0 +1,14 @@
+.modal-ov { position: fixed; inset: 0; background: rgba(4,44,83,.4); display: flex; align-items: flex-start; justify-content: center; padding-top: 60px; z-index: 300; animation: fadeIn .2s var(--ease); }
+.modal { background: white; border-radius: 16px; padding: 1.5rem; width: 92%; max-width: 420px; animation: scaleIn .25s var(--ease); box-shadow: 0 24px 48px rgba(4,44,83,.2); max-height: 90vh; overflow-y: auto; }
+.modal-t { font-size: 15px; font-weight: 500; color: var(--navy); margin-bottom: 1.25rem; display: flex; align-items: center; gap: 10px; }
+.mf { margin-bottom: .85rem; }
+.mf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.mf label { display: block; font-size: 10px; font-weight: 500; color: #888; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 4px; }
+.mf input, .mf select, .mf textarea { width: 100%; padding: 9px 12px; border: 1.5px solid #ddd; border-radius: 8px; font-size: 13px; color: var(--navy); outline: none; transition: all .2s; }
+.mf input:focus, .mf select:focus, .mf textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(24,95,165,.1); }
+.mf textarea { min-height: 70px; resize: vertical; }
+.m-acts { display: flex; gap: 8px; justify-content: flex-end; margin-top: 1.25rem; }
+.m-can { background: none; border: 1.5px solid #ddd; border-radius: 8px; padding: 7px 14px; font-size: 12px; color: #666; transition: all .2s; }
+.m-can:hover { border-color: #888; color: var(--navy); }
+.m-sav { background: var(--navy); color: white; border: none; border-radius: 8px; padding: 7px 16px; font-size: 12px; font-weight: 500; transition: all .2s; }
+.m-sav:hover { background: var(--navy2); }

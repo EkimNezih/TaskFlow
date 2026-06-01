@@ -1,0 +1,43 @@
+.dash-root { display: flex; flex-direction: column; height: 100vh; }
+.layout { display: flex; flex: 1; overflow: hidden; }
+.main { flex: 1; overflow-y: auto; background: #f0f4f8; }
+.overdue-banner { background: #FCEBEB; border-bottom: 1px solid #F7C1C1; padding: .6rem 1.5rem; display: flex; align-items: center; gap: 10px; }
+.od-label { font-size: 12px; font-weight: 500; color: #A32D2D; }
+.od-tasks { display: flex; gap: 8px; flex-wrap: wrap; margin-left: 4px; }
+.od-pill { font-size: 11px; background: #F09595; color: #501313; padding: 2px 9px; border-radius: 20px; cursor: pointer; transition: all .2s; font-weight: 500; }
+.od-pill:hover { background: #E24B4A; color: white; }
+.main-inner { padding: 1.5rem; }
+.ph { margin-bottom: 1.5rem; animation: fadeSlideIn .4s var(--ease); }
+.pt { font-size: 18px; font-weight: 500; color: var(--navy); }
+.ps { font-size: 12px; color: #888; margin-top: 3px; }
+.sg { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 1.5rem; }
+.sc { background: white; border-radius: 12px; padding: .9rem 1rem; border: 1px solid #E8ECF0; transition: transform .2s, box-shadow .2s; animation: fadeSlideIn .4s var(--ease) both; position: relative; overflow: hidden; }
+.sc:nth-child(1){animation-delay:.05s;}.sc:nth-child(2){animation-delay:.1s;}.sc:nth-child(3){animation-delay:.15s;}.sc:nth-child(4){animation-delay:.2s;}
+.sc:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(4,44,83,.1); }
+.sc::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; border-radius: 0 0 12px 12px; }
+.sc.sb::after { background: var(--blue); } .sc.sg2::after { background: #3B6D11; } .sc.sam::after { background: #854F0B; } .sc.sr::after { background: #A32D2D; }
+.sl { font-size: 10px; color: #888; margin-bottom: 6px; font-weight: 500; text-transform: uppercase; letter-spacing: .06em; }
+.sv { font-size: 22px; font-weight: 500; color: var(--navy); }
+.ss { font-size: 10px; color: #bbb; margin-top: 3px; }
+.sec-hd { display: flex; align-items: center; justify-content: space-between; margin-bottom: .9rem; }
+.sec-t { font-size: 13px; font-weight: 500; color: var(--navy); }
+.add-b { display: flex; align-items: center; gap: 5px; font-size: 12px; background: var(--navy); color: white; border: none; border-radius: 7px; padding: 6px 12px; font-weight: 500; transition: all .2s; }
+.add-b:hover { background: var(--navy2); transform: translateY(-1px); }
+.tg { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+.empty-s { text-align: center; padding: 2rem 1rem; color: #bbb; font-size: 12px; grid-column: 1/-1; }
+.users-table-wrap { background: white; border-radius: 12px; border: 1px solid #E8ECF0; overflow: hidden; animation: fadeSlideIn .4s var(--ease); }
+.ut { width: 100%; border-collapse: collapse; font-size: 13px; }
+.ut thead { background: #f8fafc; }
+.ut th { font-size: 10px; color: #bbb; font-weight: 500; text-align: left; padding: 9px 14px; border-bottom: 1px solid #E8ECF0; text-transform: uppercase; letter-spacing: .06em; }
+.ut td { padding: 10px 14px; border-bottom: 1px solid #F1EFE8; color: #5F5E5A; vertical-align: middle; transition: background .15s; }
+.ut tbody tr { transition: background .15s; }
+.ut tbody tr:hover td { background: #f8fafc; }
+.uname { display: flex; align-items: center; gap: 8px; font-weight: 500; color: var(--navy); }
+.av { width: 28px; height: 28px; border-radius: 50%; background: #B5D4F4; display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 500; color: #0C447C; transition: transform .2s; }
+.ut tbody tr:hover .av { transform: scale(1.08); }
+.rtag2 { font-size: 10px; padding: 2px 8px; border-radius: 20px; font-weight: 500; }
+.ra { background: #B5D4F4; color: #0C447C; } .rm { background: #C0DD97; color: #27500A; } .re { background: #FAC775; color: #633806; }
+.tcb-row { display: flex; align-items: center; gap: 8px; }
+.tcb-track { width: 80px; height: 4px; background: #F1EFE8; border-radius: 2px; overflow: hidden; }
+.tcb-fill { height: 100%; background: var(--blue); border-radius: 2px; transition: width .8s var(--ease); }
+.tcb-num { font-size: 12px; color: #5F5E5A; }

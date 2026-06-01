@@ -1,0 +1,21 @@
+.tc { background: white; border-radius: 12px; padding: .9rem; border: 1px solid #E8ECF0; cursor: pointer; transition: transform .22s var(--ease), box-shadow .22s var(--ease), border-color .2s; animation: fadeSlideIn .4s var(--ease) both; position: relative; overflow: hidden; }
+.tc::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; border-radius: 12px 12px 0 0; }
+.tc.ph2::before { background: #E24B4A; } .tc.pm::before { background: #EF9F27; } .tc.pl::before { background: #639922; }
+.tc:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(4,44,83,.13); border-color: #C8D4E0; }
+.tc.done-card { opacity: .5; filter: saturate(.3); }
+.tc.done-card:hover { opacity: .7; filter: saturate(.5); }
+.tc-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 8px; }
+.tc-n { font-size: 12px; font-weight: 500; color: var(--navy); line-height: 1.4; flex: 1; padding-right: 6px; }
+.pb { font-size: 10px; padding: 2px 7px; border-radius: 20px; font-weight: 500; flex-shrink: 0; }
+.pbh { background: #FCEBEB; color: #A32D2D; } .pbm { background: #FAEEDA; color: #633806; } .pbl { background: #EAF3DE; color: #27500A; }
+.tc-meta { display: flex; flex-direction: column; gap: 5px; margin: 8px 0; }
+.mr { display: flex; align-items: center; gap: 5px; font-size: 11px; }
+.ml { color: #bbb; min-width: 52px; font-size: 10px; text-transform: uppercase; letter-spacing: .04em; }
+.mv { color: #666; } .mv.od { color: #A32D2D; font-weight: 500; }
+.tc-foot { margin-top: 8px; border-top: 1px solid #F1EFE8; padding-top: 8px; }
+.tc-sr { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+.spl { font-size: 10px; padding: 2px 8px; border-radius: 20px; font-weight: 500; }
+.spp { background: #F1EFE8; color: #444; } .spo { background: var(--blue5); color: var(--navy2); } .spd { background: #EAF3DE; color: #27500A; }
+.pct { font-size: 10px; color: #bbb; }
+.ptr { height: 3px; background: #F1EFE8; border-radius: 2px; overflow: hidden; }
+.pfil { height: 100%; border-radius: 2px; transition: width 1s var(--ease); animation: progressFill 1s var(--ease); }
